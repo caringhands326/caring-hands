@@ -69,6 +69,17 @@
       margin: 0 0 14px;
       color: #0f172a;
     }
+    .exclusive-badge {
+      display: inline-block;
+      background: #e6f4f1;
+      color: #0f766e;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      border: 1px solid #b8e0d8;
+    }
     .hero p {
       font-size: 1.15rem;
       color: #334155;
@@ -100,12 +111,59 @@
       margin: 0 0 18px;
       color: #0f766e;
     }
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .highlight-box {
+      background: #f4f8f7;
+      border: 1px solid #cce3de;
+      border-top: 4px solid #0f766e;
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .highlight-box h3 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: #0f766e;
+    }
+    .highlight-box p {
+      margin: 0;
+      font-size: 0.98rem;
+      color: #334155;
+    }
+    .sub-heading {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 18px 0 10px;
+    }
     ul {
       margin: 0;
       padding-left: 22px;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
     }
     li { margin-bottom: 10px; }
+    .founder-card {
+      background: #f8fafc;
+      border-left: 5px solid #0f766e;
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .founder-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px;
+    }
+    .founder-role {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f766e;
+      margin: 0;
+    }
     .testimonials {
       display: flex;
       flex-direction: column;
@@ -162,6 +220,7 @@
 
   <main class="container">
     <section class="hero">
+      <div class="exclusive-badge">Exclusively for Senior Citizens Living Alone When Children Are Living Abroad</div>
       <h1>Caring Hands Companion Care</h1>
       <p>Warm, non-medical elder care, companionship, and 24-hour hospital care assistance led by a qualified social worker for families in Thodupuzha, Pala, and Muvattupuzha.</p>
       <div class="actions">
@@ -172,13 +231,37 @@
     </section>
 
     <section class="card">
-      <h2>Services</h2>
+      <h2>Key Highlights &amp; Services</h2>
+      <div class="highlight-grid">
+        <div class="highlight-box">
+          <h3>Companionship &amp; Emotional Support</h3>
+          <p>Warm, caring company and emotional support to keep your parents happy, comfortable, and never lonely.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>Hospital Assistance</h3>
+          <p>Complete support including pick-up from home, hospital visit assistance, and safe drop-off back home.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>Monthly Package Option</h3>
+          <p>Flexible monthly care packages available for consistent support and complete peace of mind for families abroad.</p>
+        </div>
+      </div>
+
+      <p class="sub-heading">Additional Services</p>
       <ul>
         <li>Weekly home visits &amp; compassionate companionship</li>
         <li>Medication reminders &amp; shopping assistance</li>
         <li>Tours &amp; special day celebrations with surprise gifts</li>
         <li>24-hour hospital care assistance</li>
       </ul>
+    </section>
+
+    <section class="card">
+      <h2>Founder</h2>
+      <div class="founder-card">
+        <p class="founder-name">Priyanka Joy</p>
+        <p class="founder-role">Medical and Psychiatric Social Worker</p>
+      </div>
     </section>
 
     <section class="card">
