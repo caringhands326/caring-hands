@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Caring Hands Companion Care</title>
+  <title>Caring Hands Companion Care | Elderly Companionship</title>
+  <meta name="description" content="Caring Hands Companion Care provides elderly companionship, emotional support and non-medical assistance in Thodupuzha, Pala and Muvattupuzha. Professional care with compassion." />
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: system-ui, sans-serif;
       background: #f4f8f7;
       color: #0f172a;
       line-height: 1.65;
@@ -56,7 +57,7 @@
       border: 1px solid #dce5e3;
       border-radius: 20px;
       padding: 30px 24px;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+      box-shadow: 0 6px 20px rgba(15,23,42,.05);
       margin-bottom: 24px;
     }
     .hero {
@@ -75,7 +76,7 @@
       color: #0f766e;
       padding: 8px 16px;
       border-radius: 999px;
-      font-size: 0.98rem;
+      font-size: .98rem;
       font-weight: 700;
       margin-bottom: 16px;
       border: 1px solid #b8e0d8;
@@ -84,13 +85,18 @@
       font-size: 1.15rem;
       color: #334155;
       max-width: 700px;
-      margin: 0 auto 26px;
+      margin: 0 auto 20px;
+    }
+    .hero .tagline {
+      font-weight: 700;
+      color: #0f766e;
     }
     .actions {
       display: flex;
       gap: 12px;
       justify-content: center;
       flex-wrap: wrap;
+      margin-top: 24px;
     }
     .btn {
       display: inline-block;
@@ -105,7 +111,6 @@
     }
     .btn-call { background: #0f766e; }
     .btn-wa { background: #16a34a; }
-    .btn-msg { background: #0284c7; }
     .card h2 {
       font-size: 1.65rem;
       margin: 0 0 18px;
@@ -113,7 +118,7 @@
     }
     .highlight-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
       gap: 14px;
       margin-bottom: 22px;
     }
@@ -131,31 +136,18 @@
     }
     .highlight-box p {
       margin: 0;
-      font-size: 0.98rem;
+      font-size: .98rem;
       color: #334155;
     }
-    .sub-heading {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #1e293b;
-      margin: 18px 0 10px;
-    }
-    ul {
-      margin: 0;
-      padding-left: 22px;
-      font-size: 1.05rem;
-    }
-    li { margin-bottom: 10px; }
-    .founder-card {
+    .founder-card, .quote {
       background: #f8fafc;
       border-left: 5px solid #0f766e;
       border-radius: 14px;
-      padding: 20px 22px;
+      padding: 20px;
     }
     .founder-name {
       font-size: 1.3rem;
       font-weight: 800;
-      color: #0f172a;
       margin: 0 0 4px;
     }
     .founder-role {
@@ -169,20 +161,8 @@
       flex-direction: column;
       gap: 18px;
     }
-    .quote {
-      background: #f8fafc;
-      border-left: 5px solid #0f766e;
-      border-radius: 14px;
-      padding: 20px;
-      font-size: 1.05rem;
-      color: #1e293b;
-    }
-    .quote p {
-      margin: 0 0 12px;
-    }
-    .quote p:last-of-type {
-      margin-bottom: 0;
-    }
+    .quote p { margin: 0 0 12px; }
+    .quote p:last-of-type { margin-bottom: 0; }
     .quote-author {
       display: block;
       margin-top: 14px;
@@ -210,81 +190,102 @@
   </style>
 </head>
 <body>
-  <header>
-    <img src="1000348077.png" alt="Caring Hands Companion Care Logo" />
-    <div>
-      <p class="brand-title">Caring Hands Companion Care</p>
-      <p class="brand-sub">Thodupuzha · Pala · Muvattupuzha</p>
+<header>
+  <img src="1000348077.png" alt="Caring Hands Companion Care Logo" />
+  <div>
+    <p class="brand-title">Caring Hands Companion Care</p>
+    <p class="brand-sub">Thodupuzha · Pala · Muvattupuzha</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="exclusive-badge">Professional Care with Compassion</div>
+    <h1>Elderly Companionship &amp; Support Services</h1>
+    <p class="tagline">
+      For Families Who Want Their Elderly Parents to Feel Supported,
+      Even When Life Keeps Them Away.
+    </p>
+    <p>
+      Supporting senior citizens when children live abroad
+      or are busy with work. Helping older adults feel valued,
+      supported and less alone through compassionate companionship
+      and professional social work support.
+    </p>
+    <div class="actions">
+      <a class="btn btn-call" href="tel:+919400256930">Call: 9400256930</a>
+      <a class="btn btn-wa" href="https://wa.me/919400256930"
+         target="_blank" rel="noopener">WhatsApp Us</a>
     </div>
-  </header>
+  </section>
 
-  <main class="container">
-    <section class="hero">
-      <div class="exclusive-badge">Exclusively for Senior Citizens Living Alone When Children Are Living Abroad</div>
-      <h1>Caring Hands Companion Care</h1>
-      <p>Warm, non-medical elder care, companionship, and 24-hour hospital care assistance led by a qualified social worker for families in Thodupuzha, Pala, and Muvattupuzha.</p>
-      <div class="actions">
-        <a class="btn btn-call" href="tel:+919400256930">Call: 9400256930</a>
-        <a class="btn btn-wa" href="https://wa.me/919400256930?text=Hello%20Caring%20Hands%20Companion%20Care%2C%20I%20would%20like%20more%20details." target="_blank" rel="noopener">WhatsApp Message</a>
-        <a class="btn btn-msg" href="sms:+919400256930?body=Hello%20Caring%20Hands%20Companion%20Care">Send SMS</a>
+  <section class="card">
+    <h2>Our Services</h2>
+    <div class="highlight-grid">
+      <div class="highlight-box">
+        <h3>Elderly Companionship</h3>
+        <p>Meaningful conversations, spending quality time and providing friendly companionship to older adults.</p>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Key Highlights &amp; Services</h2>
-      <div class="highlight-grid">
-        <div class="highlight-box">
-          <h3>Companionship &amp; Emotional Support</h3>
-          <p>Warm, caring company and emotional support to keep your parents happy, comfortable, and never lonely.</p>
-        </div>
-        <div class="highlight-box">
-          <h3>Hospital Assistance</h3>
-          <p>Complete support including pick-up from home, hospital visit assistance, and safe drop-off back home.</p>
-        </div>
-        <div class="highlight-box">
-          <h3>Monthly Package Option</h3>
-          <p>Flexible monthly care packages available for consistent support and complete peace of mind for families abroad.</p>
-        </div>
+      <div class="highlight-box">
+        <h3>Emotional Support</h3>
+        <p>A compassionate listening ear, emotional support and encouragement to reduce feelings of loneliness.</p>
       </div>
-
-      <p class="sub-heading">Additional Services</p>
-      <ul>
-        <li>Weekly home visits &amp; compassionate companionship</li>
-        <li>Medication reminders &amp; shopping assistance</li>
-        <li>Tours &amp; special day celebrations with surprise gifts</li>
-        <li>24-hour hospital care assistance</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>Founder</h2>
-      <div class="founder-card">
-        <p class="founder-name">Priyanka Joy</p>
-        <p class="founder-role">Medical and Psychiatric Social Worker</p>
+      <div class="highlight-box">
+        <h3>Essential Assistance</h3>
+        <p>Assistance with essential shopping and everyday needs through planned visits.</p>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Testimonials</h2>
-      <div class="testimonials">
-        <div class="quote">
-          <p>“Ambili is very active, trustworthy helper. May God bless her. Thanks to you too Priyanka.”</p>
-          <span class="quote-author">— @anna_remmz (Instagram)</span>
-        </div>
-
-        <div class="quote">
-          <p>“Throughout the entire time she was admitted to the hospital until she was discharged, you stood by us with so much love, care, and understanding. You understood all my worries, concerns, and tensions, and gave my mom all the support she needed.”</p>
-          <p>“Being away from home and unable to be there with her during her illness was extremely painful and stressful for me. I was going through a really difficult time emotionally, and I was completely overwhelmed with worry.”</p>
-          <p>“I especially want to mention Priyanka, who went above and beyond to help us. The care, support, and kindness you all showed my mom and our family mean more than words can express. Thank you so much, from the bottom of my heart, for everything you have done for my mom.”</p>
-          <span class="quote-author">— @jisna.mathew.98 (Instagram)</span>
-        </div>
+      <div class="highlight-box">
+        <h3>Hospital Assistance</h3>
+        <p>Support during hospital visits and assistance with hospital-related needs, by prior arrangement.</p>
       </div>
-    </section>
-  </main>
+    </div>
+    <h3>Our Approach</h3>
+    <ul>
+      <li>Planned home visits and personal companionship.</li>
+      <li>Meaningful conversations and engaging activities.</li>
+      <li>Support for families living away from their elderly parents.</li>
+      <li>Individualised companionship based on the needs of older adults.</li>
+    </ul>
+    <p>
+      <strong>Note:</strong> Caring Hands provides non-medical companionship
+      and social support services. We do not provide nursing or medical treatment.
+    </p>
+  </section>
 
-  <footer>
-    <p><strong>Caring Hands Companion Care</strong></p>
-    <p>Phone: <a href="tel:+919400256930">9400256930</a> · Instagram: <a href="https://instagram.com/caringhands_sw" target="_blank" rel="noopener">@caringhands_sw</a></p>
-  </footer>
+  <section class="card">
+    <h2>About the Founder</h2>
+    <div class="founder-card">
+      <p class="founder-name">Priyanka Joy</p>
+      <p class="founder-role">MSW | Qualified Social Worker</p>
+      <p>
+        Founded with a vision to support older adults through compassionate
+        companionship, dignity and meaningful human connection.
+      </p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="quote">
+        <p>“Ambili is very active, trustworthy helper. May God bless her. Thanks to you too Priyanka.”</p>
+        <span class="quote-author">— @anna_remmz (Instagram)</span>
+      </div>
+      <div class="quote">
+        <p>“Throughout the entire time she was admitted to the hospital until she was discharged, you stood by us with so much love, care, and understanding. You understood all my worries, concerns, and tensions, and gave my mom all the support she needed.”</p>
+        <p>“Being away from home and unable to be there with her during her illness was extremely painful and stressful for me. I was going through a really difficult time emotionally, and I was completely overwhelmed with worry.”</p>
+        <p>“I especially want to mention Priyanka, who went above and beyond to help us. The care, support, and kindness you all showed my mom and our family mean more than words can express. Thank you so much, from the bottom of my heart, for everything you have done for my mom.”</p>
+        <span class="quote-author">— @jisna.mathew.98 (Instagram)</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Caring Hands Companion Care</strong></p>
+  <p>Phone: <a href="tel:+919400256930">9400256930</a></p>
+  <p>Email: <a href="mailto:caringhands326@gmail.com">caringhands326@gmail.com</a></p>
+  <p>Thodupuzha · Pala · Muvattupuzha</p>
+</footer>
 </body>
 </html>
